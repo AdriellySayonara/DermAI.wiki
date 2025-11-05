@@ -1,7 +1,6 @@
 
 ---
 
-## Page: **Testing**
 
 
 # Testing
