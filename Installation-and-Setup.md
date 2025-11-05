@@ -1,7 +1,7 @@
 
 ---
 
-## 📄 Page: **Installation-and-Setup**
+## Page: **Installation-and-Setup**
 
 
 # Installation and Setup
